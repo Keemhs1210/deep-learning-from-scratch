@@ -1,0 +1,6 @@
+# 데스크탑↔노트북 줄바꿈(CRLF/LF) 차이로 인한 불필요한 diff 방지.
+# 저장소에는 LF로 정규화해 보관하고, 체크아웃 시 OS에 맞춰 변환한다.
+* text=auto
+*.py  text
+*.md  text
+*.txt text

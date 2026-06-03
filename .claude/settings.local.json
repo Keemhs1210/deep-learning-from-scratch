@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "WebFetch(domain:cs231n.github.io)",
-      "PowerShell(gh *)"
-    ]
-  }
-}
