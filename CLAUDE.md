@@ -84,6 +84,13 @@ softmax_loss_*, compute_distances_two/one/no_loops, TwoLayerNet, optim.py 의 (n
 - Stage 0(NumPy 워밍업), Stage 8(진단), study_materials 의 LU/QR/SVD 는 CS231n 밖의 우리 추가분.
 사용자가 "CS231n 완전 정합"을 원하면 Image Features/Self-Supervised/CLIP·DINO Stage 를 추가 생성할 것.
 
+## 저장소 / 멀티머신 동기화
+- 원격: https://github.com/Keemhs1210/deep-learning-from-scratch (Public), 기본 브랜치 `main`.
+- 데스크탑↔노트북 어디서든 공부. `.gitattributes`(EOL 정규화)·`.gitignore`로 충돌 방지.
+- **매번 규칙**: 작업 시작 전 `git pull`, 끝나면 `git add -A && git commit -m "..." && git push`.
+  (두 머신을 오가므로 pull-먼저/push-끝나고를 습관화. 안 하면 diverge.)
+- 새 머신: `git clone <원격>` 후 `pip install -r requirements.txt`.
+
 ## 참고 자료
 - CS231n (Stanford): http://cs231n.stanford.edu — 백본. A1=kNN·SVM·Softmax·2-layer,
   A2=모듈식 FC·BN·Dropout·CNN→PyTorch, A3=RNN/LSTM captioning.
