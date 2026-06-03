@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 테스트/캐시
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 가상환경
+.venv/
+venv/
+env/
+ENV/
+
+# 데이터셋 (CIFAR-10 등 대용량은 커밋하지 않는다)
+data/
+datasets/
+*.npy
+*.npz
+*.tar.gz
+*.pkl
+
+# 노트북 체크포인트
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,7 @@
+# Stage 0~5 (밑바닥 구현)는 NumPy만 사용한다. torch/tensorflow를 import 하지 마라.
+numpy>=1.24
+pytest>=7.0
+
+# Stage 6 이후 PyTorch 전환 단계에서 주석을 풀고 설치한다.
+# torch>=2.1
+# torchvision>=0.16
